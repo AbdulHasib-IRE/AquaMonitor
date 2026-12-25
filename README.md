@@ -49,3 +49,7 @@ Every run is seeded, so the files in `results/` are reproduced exactly; `payload
 different example among the reports of maximum length.
 
 The bench talks to no network and to no third-party account; the database address in the test builds is a placeholder.
+
+## Licence
+
+MIT, see `LICENSE`.

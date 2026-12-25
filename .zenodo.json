@@ -1,0 +1,12 @@
+{
+  "title": "AquaMonitor: firmware, host test bench and result files of a solar-powered ESP32 and GPRS pond water-quality node",
+  "description": "Firmware of the AquaMonitor pond water-quality node (ESP32-WROOM-32, SIM800L GPRS modem, Firebase Realtime Database) with blank credentials, the host test bench that runs the unmodified sketch on a workstation, the experiment and analysis scripts, and the frozen result files. All results are host-test results or values derived from datasheets and listed prices; none was measured on the hardware.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Sani, Al Amin", "affiliation": "Department of Science, Moulvibazar Government College, Bangladesh", "orcid": "0009-0009-3198-9687"},
+    {"name": "Islam, Kamrul", "affiliation": "Department of Computer Science and Engineering, Bangladesh University of Business and Technology, Bangladesh", "orcid": "0009-0005-2726-1053"},
+    {"name": "Hasib, Abdul", "affiliation": "Department of Internet of Things and Robotics Engineering, University of Frontier Technology, Bangladesh; Center for Bioinformatics and Artificial Intelligence (CBIAI), Uttara University, Dhaka, Bangladesh", "orcid": "0009-0000-6630-4240"}
+  ],
+  "keywords": ["aquaculture", "water quality", "IoT", "ESP32", "GPRS", "firmware testing"]
+}
