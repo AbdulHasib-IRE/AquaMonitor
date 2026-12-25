@@ -1,0 +1,26 @@
+id,check,result,evidence
+C01,"Blank settings: reports on the serial port only, no network call",PASS,"12 reports in 60 s, period [5000] ms, HTTPS requests 0"
+C02,Database URL and credential settings are validated before any upload,PASS,"rejected: http scheme, URL with path, illegal character, empty API key, empty APN; trailing slashes trimmed and accepted"
+C03,"Missing temperature probe: flagged invalid, TDS falls back to 25 C and says so",PASS,"temperature={'valid': False}, tds.status=assumed_25C, compensation_c=25"
+C04,Water temperature outside 0-55 C: no TDS estimate is reported,PASS,"60 C -> temperature_out_of_range; 85 C (probe reset value) -> valid=True, temperature_out_of_range"
+C05,"Pin voltage outside 150-3100 mV or a saturated code: check_adc, no value",PASS,60 mV -> check_adc; 3150 mV -> check_adc; 3300 mV (code 4095) -> check_adc
+C06,"Calibration constants left at zero: needs_calibration, electrical values only",PASS,"ph=needs_calibration, turbidity=needs_calibration"
+C07,"pH: interpolated between buffers, flagged when extrapolated, withheld outside 0-14",PASS,2500 mV -> 7 (ok); 3030 mV -> 4 (ok); 3200 mV -> 3.04 (extrapolated); 2000 mV -> 9.83 (extrapolated); 600 mV -> no value (outside_range)
+C08,"Turbidity: estimate only between the two standards, never extrapolated",PASS,4100 mV -> 50 (ok); 4200 mV -> 0 (ok); 4000 mV -> 100 (ok); 4300 mV -> no estimate (outside_range); 3900 mV -> no estimate (outside_range)
+C09,"TDS: estimate inside 0-1000 ppm, module and ADC limits flagged, voltage-only mode available",PASS,1000 mV -> 367 (using_probe); 100 mV -> no estimate (check_adc_or_module); 2200 mV -> no estimate (outside_range); 2400 mV -> no estimate (check_adc_or_module); curve off -> voltage_only
+C10,"Every report is valid JSON, fits the 1024-byte buffer and carries the six children the database rule requires",PASS,"23224 reports, 12666 distinct, 436 to 488 bytes"
+C11,"Rejected sign-in: no database write is attempted, retries back off, upload resumes afterwards",PASS,"6 rejected sign-ins, retry delays [15, 30, 60, 120, 240, 300] s, first write request at 802.2 s"
+C12,HTTP 401 on write: the token is dropped and a fresh sign-in precedes the next write,PASS,"3 denied writes, 4 sign-ins in 900 s, last accepted write at 848.3 s"
+C13,Retry delay doubles from 15 s and is capped at 300 s,PASS,"delays [15, 30, 60, 120, 240, 300, 300, 300, 300, 300, 300, 300, 300] s over one hour without coverage"
+C14,A successful upload resets the retry delay to 15 s,PASS,"first outage delays [15, 30, 60, 120, 240, 300] s; second outage starts at [15, 30, 60] s"
+C15,Each upload carries the newest report (single-slot queue),PASS,age of the report at request start: max 4965 ms over 1440 uploads
+C16,An upload cycle starts every 60 s while the link is healthy,PASS,cycle start intervals [60000] ms over 24 h; accepted writes arrive 45.9 to 73.5 s apart
+C17,One sign-in serves 55 min of uploads and no expired token is ever sent,PASS,"26 sign-ins and 1440 accepted writes in 24 h, 0 denied"
+C18,"No clock, no TLS: uploads wait until network time is available",PASS,"HTTPS requests 0, retry delays [15, 30, 60, 120, 240] s"
+C19,"Modem absent or unpowered: reported, sampling continues",PASS,"report period [5000] ms, 120 reports in 600 s"
+C20,Sampling period is unaffected while the uploader blocks on the network,PASS,"report period [5000] ms across a 45 min outage, 720 reports in 3600 s"
+C21,"Sign-in response above the 8192-byte capture limit is rejected, not parsed in part",PASS,writes attempted 0
+C22,"32-bit millisecond counter rollover does not disturb sampling, uploads or token renewal",PASS,"rollover at 3600 s; cycle start intervals [60000] ms, report period [5000] ms, 4 sign-ins in 3 h"
+C23,Wi-Fi build uploads through the same path,PASS,10 accepted writes in 600 s
+C24,Unreachable server with the link up: the request times out after 45 s and is retried,PASS,"4 timed-out requests of 45.0 s each, retry delays [15, 30, 60, 120] s"
+C25,ADC configured for 12 bits and 11 dB attenuation at start-up,PASS,"resolution 12 bits, attenuation code 3"

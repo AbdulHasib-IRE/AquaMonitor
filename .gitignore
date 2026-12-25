@@ -1,0 +1,4 @@
+builds/
+runs/
+ArduinoJson/
+__pycache__/

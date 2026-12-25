@@ -1,0 +1,466 @@
+{
+ "timing": {
+  "ds18b20_conv_ms": 750,
+  "per_channel_ms": 65,
+  "cycle_ms": 1010,
+  "period_ms": 5000,
+  "duty_pct": 20.2,
+  "adc_reads_per_report": 172,
+  "reports_per_upload": 12,
+  "cycle_no_probe_ms": 260
+ },
+ "data": {
+  "token_len_assumed": 930,
+  "url_fixed_bytes": 113.0,
+  "url_bytes": 1043.0,
+  "body_bytes_mean": 476.04402777777784,
+  "body_kb_day": 685.5034,
+  "url_kb_day": 1501.92,
+  "signin_kb_day": 40.066,
+  "total_mb_day": 2.2274894,
+  "total_mb_30d": 66.824682,
+  "url_share_pct": 67.42658348901683,
+  "token_share_pct": 60.121498221271,
+  "uploads_day": 1440,
+  "signins_day": 26
+ },
+ "energy": {
+  "modem_duty_pct": 7.4283966012409985,
+  "modem_avg_ma": 36.25191979357433,
+  "nominal_w": 1.6687318050195041,
+  "low_w": 1.3144986895350859,
+  "high_w": 2.059465114598573,
+  "nominal_wh_day": 40.049563320468096,
+  "low_wh_day": 31.54796854884206,
+  "high_wh_day": 49.42716275036575,
+  "battery_wh": 9.620000000000001,
+  "autonomy_h": 5.764856863795176,
+  "autonomy_h_lo": 4.671115782349687,
+  "autonomy_h_hi": 7.318379300478739,
+  "components_w": {
+   "ESP32 (CPU on, radio off)": 0.28823529411764703,
+   "MQ-135 heater": 0.9803921568627452,
+   "Turbidity sensor": 0.23529411764705885,
+   "TDS board": 0.026470588235294117,
+   "DS18B20": 0.0005823529411764706,
+   "SIM800L modem": 0.13775729521558244
+  },
+  "boost_loss_w": 0.2296461764705883,
+  "share_pct": {
+   "ESP32 (CPU on, radio off)": 17.27271531894115,
+   "MQ-135 heater": 58.75073237735086,
+   "Turbidity sensor": 14.100175770564205,
+   "TDS board": 1.586269774188473,
+   "DS18B20": 0.03489793503214641,
+   "SIM800L modem": 8.255208823923168
+  },
+  "eta_harvest": 0.7,
+  "eta_boost": 0.85,
+  "heater_nominal_w": 0.8333333333333334,
+  "scenarios_w": {
+   "A as built": 1.6687318050195041,
+   "B heater off": 0.688339648156759,
+   "C heater off, light sleep between reports": 0.46208317756852363,
+   "D as C, sensors powered only while sampling": 0.2743184716861707
+  },
+  "scenarios_wh_day": {
+   "A as built": 40.049563320468096,
+   "B heater off": 16.520151555762215,
+   "C heater off, light sleep between reports": 11.089996261644567,
+   "D as C, sensors powered only while sampling": 6.583643320468097
+  },
+  "esp_sleep_avg_ma": 10.536400000000002,
+  "harvest_5w_wh_day": {
+   "3": 10.5,
+   "4": 14.0,
+   "5": 17.5
+  },
+  "panel_needed_w": {
+   "A as built": {
+    "3": 19.071220628794336,
+    "4": 14.30341547159575,
+    "5": 11.442732377276599
+   },
+   "B heater off": {
+    "3": 7.866738836077246,
+    "4": 5.900054127057935,
+    "5": 4.7200433016463474
+   },
+   "C heater off, light sleep between reports": {
+    "3": 5.280950600783128,
+    "4": 3.9607129505873453,
+    "5": 3.168570360469876
+   },
+   "D as C, sensors powered only while sampling": {
+    "3": 3.1350682478419514,
+    "4": 2.3513011858814634,
+    "5": 1.8810409487051705
+   }
+  },
+  "coverage_5w_pct": {
+   "A as built": {
+    "3": 26.21751432339282,
+    "4": 34.95668576452376,
+    "5": 43.6958572056547
+   },
+   "B heater off": {
+    "3": 63.55873894109409,
+    "4": 84.74498525479211,
+    "5": 105.93123156849015
+   },
+   "C heater off, light sleep between reports": {
+    "3": 94.67992371029821,
+    "4": 126.23989828039763,
+    "5": 157.79987285049702
+   },
+   "D as C, sensors powered only while sampling": {
+    "3": 159.48616121648357,
+    "4": 212.6482149553114,
+    "5": 265.81026869413927
+   }
+  },
+  "battery_14h_wh": {
+   "A as built": 23.362245270273057,
+   "B heater off": 9.636755074194625,
+   "C heater off, light sleep between reports": 6.469164485959331,
+   "D as C, sensors powered only while sampling": 3.8404586036063897
+  },
+  "battery_14h_ah": {
+   "A as built": 6.314120343317042,
+   "B heater off": 2.6045283984309795,
+   "C heater off, light sleep between reports": 1.7484228340430623,
+   "D as C, sensors powered only while sampling": 1.0379617847584837
+  }
+ },
+ "cost": {
+  "rate_bdt_per_usd": 125.129,
+  "rate_date": "22 December 2026",
+  "sections_bdt": {
+   "Electronics, solar power and SIM": 8158.5,
+   "Assembly and battery protection": 354.06,
+   "Optional tools, enclosure and calibration supplies": 1715
+  },
+  "station_bdt": 8512.56,
+  "station_usd": 68.0302727585132,
+  "with_optional_bdt": 10227.56,
+  "with_optional_usd": 81.73612831557831,
+  "optional_bdt": 1715,
+  "n_items": 27,
+  "groups_bdt": {
+   "Controller": 495.0,
+   "Water sensors": 5022.0,
+   "Gas sensor": 175.0,
+   "Cellular link": 780.0,
+   "Solar supply": 1798.06,
+   "Passives and wiring": 242.5
+  },
+  "groups_pct": {
+   "Controller": 5.814936987228284,
+   "Water sensors": 58.99517888860696,
+   "Gas sensor": 2.055785803565555,
+   "Cellular link": 9.162931010177902,
+   "Solar supply": 21.122435554051897,
+   "Passives and wiring": 2.848731756369412
+  },
+  "items": [
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "ESP32 DevKit V1, 30 pins",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 495,
+    "cost_bdt": 495,
+    "shop": "Robotics Shop BD",
+    "note": "ESP-WROOM-32 with Micro-USB"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "Analog pH meter kit for Arduino",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 2150,
+    "cost_bdt": 2150,
+    "shop": "RoboticsBD",
+    "note": "BNC probe kit. Use PO on GPIO 34."
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "SEN0244 TDS module and probe",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 1848,
+    "cost_bdt": 1848,
+    "shop": "Electronics.com.bd",
+    "note": "0\u20132.3 V output to GPIO 35"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "Analog water turbidity sensor",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 825,
+    "cost_bdt": 825,
+    "shop": "Robotics Shop BD",
+    "note": "Analog output to GPIO 32 via divider"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "MQ-135 gas sensor module",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 175,
+    "cost_bdt": 175,
+    "shop": "Robotech BD",
+    "note": "Analog output to GPIO 33 via divider"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "Waterproof DS18B20-compatible probe",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 199,
+    "cost_bdt": 199,
+    "shop": "RoboticsBD",
+    "note": "Water temperature on GPIO 4"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "SIM800L GSM/GPRS module and antenna",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 380,
+    "cost_bdt": 380,
+    "shop": "Robotics Shop BD",
+    "note": "Antenna and headers included"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "Grameenphone Nishchinto prepaid SIM",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 400,
+    "cost_bdt": 400,
+    "shop": "Grameenphone",
+    "note": "Check 2G coverage. Reuse a SIM if available."
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "Solar panel, 12 V, 5 W",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 594,
+    "cost_bdt": 594,
+    "shop": "HTE Bangladesh",
+    "note": "Example size. Check daily energy demand."
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "CN3791 solar charger, 12 V input",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 449,
+    "cost_bdt": 449,
+    "shop": "BDTronics",
+    "note": "For one 3.7 V Li-ion cell"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "18650 Li-ion cell, 2,600 mAh, 2C",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 540,
+    "cost_bdt": 540,
+    "shop": "Electronics.com.bd",
+    "note": "Listing gives 3.6 and 3.7 V. Check the cell."
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "MT3608 adjustable boost converter",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 70,
+    "cost_bdt": 70,
+    "shop": "Naba Tech Shop",
+    "note": "Set the ESP32 VIN supply to 5 V."
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "1,000 \u00b5F electrolytic capacitor, 10 V or higher",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 15,
+    "cost_bdt": 15,
+    "shop": "Naba Tech Shop",
+    "note": "Voltage rating varies. Check before ordering."
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "10 k\u03a9 resistor, \u00bc W",
+    "needed": 6,
+    "per_pack": 10,
+    "packs": 1,
+    "pack_bdt": 4.5,
+    "cost_bdt": 4.5,
+    "shop": "RC Product BD",
+    "note": "Two per pH, turbidity and MQ-135 divider"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "4.7 k\u03a9 resistor, \u00bc W",
+    "needed": 1,
+    "per_pack": 10,
+    "packs": 1,
+    "pack_bdt": 5,
+    "cost_bdt": 5,
+    "shop": "Engineering Electronics",
+    "note": "DS18B20 data pull-up to 3.3 V"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "1 k\u03a9 resistor, \u00bc W",
+    "needed": 2,
+    "per_pack": 10,
+    "packs": 1,
+    "pack_bdt": 4.5,
+    "cost_bdt": 4.5,
+    "shop": "RC Product BD",
+    "note": "One in each direction on the modem UART"
+   },
+   {
+    "section": "Electronics, solar power and SIM",
+    "item": "5.6 k\u03a9 resistor, \u00bc W",
+    "needed": 1,
+    "per_pack": 10,
+    "packs": 1,
+    "pack_bdt": 4.5,
+    "cost_bdt": 4.5,
+    "shop": "RC Product BD",
+    "note": "Pull-down at RXD for a bare SIM800L"
+   },
+   {
+    "section": "Assembly and battery protection",
+    "item": "1S Li-ion battery protection board, 15 A",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 90,
+    "cost_bdt": 90,
+    "shop": "Volt Electronics BD",
+    "note": "Verify current limits against the cell rating."
+   },
+   {
+    "section": "Assembly and battery protection",
+    "item": "Single 18650 battery holder with leads",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 40.06,
+    "cost_bdt": 40.06,
+    "shop": "TechShopBD",
+    "note": "Check the holder and lead current ratings."
+   },
+   {
+    "section": "Assembly and battery protection",
+    "item": "20 AWG silicone power wire set",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 45,
+    "cost_bdt": 45,
+    "shop": "Robotech BD",
+    "note": "One red and one black lead, 1 ft each"
+   },
+   {
+    "section": "Assembly and battery protection",
+    "item": "20 cm Dupont jumper wires",
+    "needed": 40,
+    "per_pack": 40,
+    "packs": 1,
+    "pack_bdt": 99,
+    "cost_bdt": 99,
+    "shop": "RoboticsBD",
+    "note": "One 40-wire pack for signal connections"
+   },
+   {
+    "section": "Assembly and battery protection",
+    "item": "Double-sided FR-4 prototype board, 5 \u00d7 7 cm",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 80,
+    "cost_bdt": 80,
+    "shop": "RoboticsBD",
+    "note": "Solder the signal dividers and connectors."
+   },
+   {
+    "section": "Optional tools, enclosure and calibration supplies",
+    "item": "Micro-USB data cable, 1 m",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 250,
+    "cost_bdt": 250,
+    "shop": "RoboticsBD",
+    "note": "For uploading the Arduino sketch"
+   },
+   {
+    "section": "Optional tools, enclosure and calibration supplies",
+    "item": "ABS enclosure, 200 \u00d7 120 \u00d7 55 mm",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 995,
+    "cost_bdt": 995,
+    "shop": "HTE Bangladesh",
+    "note": "Check clearance and cable entries."
+   },
+   {
+    "section": "Optional tools, enclosure and calibration supplies",
+    "item": "pH 4.01 calibration buffer powder",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 60,
+    "cost_bdt": 60,
+    "shop": "Labtex Bangladesh",
+    "note": "Set PH_B to the value printed on the packet."
+   },
+   {
+    "section": "Optional tools, enclosure and calibration supplies",
+    "item": "pH 6.86 calibration buffer powder",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 60,
+    "cost_bdt": 60,
+    "shop": "Labtex Bangladesh",
+    "note": "Set PH_A to the value printed on the packet."
+   },
+   {
+    "section": "Optional tools, enclosure and calibration supplies",
+    "item": "1,413 \u00b5S/cm conductivity standard, 30 mL",
+    "needed": 1,
+    "per_pack": 1,
+    "packs": 1,
+    "pack_bdt": 350,
+    "cost_bdt": 350,
+    "shop": "Labtex Bangladesh",
+    "note": "Conductivity reference for checking TDS."
+   }
+  ],
+  "water_sensors_pct": 58.99517888860696
+ }
+}

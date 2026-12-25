@@ -1,0 +1,8 @@
+{
+ "n_reports": 23224,
+ "n_distinct": 12666,
+ "min_bytes": 436,
+ "max_bytes": 488,
+ "min_body": "{\"temperature\":{\"valid\":true,\"c\":25},\"ph\":{\"raw\":1551,\"adc_mV\":1250,\"sensor_mV\":2500,\"adc_in_range\":true,\"value\":7,\"status\":\"ok\"},\"tds\":{\"raw\":1241,\"adc_mV\":1000,\"sensor_mV\":1000,\"adc_in_range\":true,\"status\":\"voltage_only\"},\"turbidity\":{\"raw\":2482,\"adc_mV\":2000,\"sensor_mV\":4000,\"adc_in_range\":true,\"estimated_ntu\":100,\"status\":\"ok\"},\"mq135\":{\"raw\":745,\"adc_mV\":600,\"sensor_mV\":1200,\"adc_in_range\":true},\"updatedAt\":{\".sv\":\"timestamp\"}}",
+ "max_body": "{\"temperature\":{\"valid\":true,\"c\":25},\"ph\":{\"raw\":1551,\"adc_mV\":1249,\"sensor_mV\":2498,\"adc_in_range\":true,\"value\":7.01,\"status\":\"extrapolated\"},\"tds\":{\"raw\":1239,\"adc_mV\":1001,\"sensor_mV\":1001,\"adc_in_range\":true,\"compensation_c\":25,\"estimated_ppm\":368,\"status\":\"using_probe\"},\"turbidity\":{\"raw\":2484,\"adc_mV\":2000,\"sensor_mV\":4000,\"adc_in_range\":true,\"estimated_ntu\":100,\"status\":\"ok\"},\"mq135\":{\"raw\":745,\"adc_mV\":600,\"sensor_mV\":1200,\"adc_in_range\":true},\"updatedAt\":{\".sv\":\"timestamp\"}}"
+}

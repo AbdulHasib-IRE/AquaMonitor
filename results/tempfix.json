@@ -1,0 +1,187 @@
+{
+ "in_range": [
+  {
+   "temp_c": 0,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 5,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 10,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 15,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 20,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 25,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 30,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 35,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 40,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 45,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 50,
+   "reports": 120,
+   "identical": 120
+  },
+  {
+   "temp_c": 55,
+   "reports": 120,
+   "identical": 120
+  }
+ ],
+ "out_of_range": [
+  {
+   "temp_c": -5,
+   "case": "below range",
+   "gprs": {
+    "temperature": {
+     "valid": true,
+     "c": -5
+    },
+    "tds_status": "temperature_out_of_range",
+    "tds_value": false,
+    "compensation_c": null
+   },
+   "temp_bound": {
+    "temperature": {
+     "valid": false
+    },
+    "tds_status": "assumed_25C",
+    "tds_value": true,
+    "compensation_c": 25
+   }
+  },
+  {
+   "temp_c": 60,
+   "case": "above range",
+   "gprs": {
+    "temperature": {
+     "valid": true,
+     "c": 60
+    },
+    "tds_status": "temperature_out_of_range",
+    "tds_value": false,
+    "compensation_c": null
+   },
+   "temp_bound": {
+    "temperature": {
+     "valid": false
+    },
+    "tds_status": "assumed_25C",
+    "tds_value": true,
+    "compensation_c": 25
+   }
+  },
+  {
+   "temp_c": 85,
+   "case": "power-on value",
+   "gprs": {
+    "temperature": {
+     "valid": true,
+     "c": 85
+    },
+    "tds_status": "temperature_out_of_range",
+    "tds_value": false,
+    "compensation_c": null
+   },
+   "temp_bound": {
+    "temperature": {
+     "valid": false
+    },
+    "tds_status": "assumed_25C",
+    "tds_value": true,
+    "compensation_c": 25
+   }
+  },
+  {
+   "temp_c": -999,
+   "case": "probe absent",
+   "gprs": {
+    "temperature": {
+     "valid": false
+    },
+    "tds_status": "assumed_25C",
+    "tds_value": true,
+    "compensation_c": 25
+   },
+   "temp_bound": {
+    "temperature": {
+     "valid": false
+    },
+    "tds_status": "assumed_25C",
+    "tds_value": true,
+    "compensation_c": 25
+   }
+  }
+ ],
+ "in_range_reports": 1440,
+ "in_range_identical": 1440,
+ "day85_gprs": {
+  "dur_s": 86400,
+  "samples": 17280,
+  "serial_lines": 18723,
+  "http": 1466,
+  "http_fail": 0,
+  "signins": 26,
+  "signin_ok": 26,
+  "puts": 1440,
+  "writes": 1440,
+  "denied": 0,
+  "body_bytes": 645120,
+  "url_bytes": 1501920,
+  "resp_bytes": 35230,
+  "invalid_payload": 0,
+  "adc_bits": 12,
+  "adc_atten": 3
+ },
+ "day85_temp_bound": {
+  "dur_s": 86400,
+  "samples": 17280,
+  "serial_lines": 18723,
+  "http": 1466,
+  "http_fail": 0,
+  "signins": 26,
+  "signin_ok": 26,
+  "puts": 1440,
+  "writes": 1440,
+  "denied": 0,
+  "body_bytes": 675360,
+  "url_bytes": 1501920,
+  "resp_bytes": 35230,
+  "invalid_payload": 0,
+  "adc_bits": 12,
+  "adc_atten": 3
+ }
+}
